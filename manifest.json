@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "K2 pour Fluidd : caméra et CFS",
+  "version": "1.0.0",
+  "description": "Affiche la caméra et le CFS des imprimantes Creality K2 sur le tableau de bord Fluidd, sans accès root.",
+  "content_scripts": [{ "matches": ["http://*/*"], "js": ["fluidd.js"], "run_at": "document_idle" }],
+  "web_accessible_resources": [{ "resources": ["camera.html"], "matches": ["http://*/*"] }]
+}
